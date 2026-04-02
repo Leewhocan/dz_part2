@@ -130,3 +130,5 @@ Observable.just(1, 2, 3, 4, 5)
         () -> System.out.println("Completed")
     );
 ```
+
+Мишин Никита Андреевич
